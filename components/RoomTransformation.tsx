@@ -8,7 +8,7 @@ export default function RoomTransformation() {
         <div className="relative h-screen w-full overflow-hidden">
 
             <Image
-                src="/images/empty-room.png"
+                src="/images/empty-room-updated.png"
                 alt="Empty Room"
                 fill
                 priority
@@ -31,7 +31,7 @@ export default function RoomTransformation() {
             >
                 <div className="relative h-full w-screen">
                     <Image
-                        src="/images/luxury-room.png"
+                        src="/images/luxury-room-updated.png"
                         alt="Luxury Room"
                         fill
                         priority

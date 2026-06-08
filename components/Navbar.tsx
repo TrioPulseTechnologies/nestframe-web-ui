@@ -44,15 +44,15 @@ export default function Navbar() {
             <Image
               src="/nestFrameLogo.svg"
               alt="Nestframe"
-              width={90}
-              height={30}
+              width={160}
+              height={60}
               priority
               className="
-                                h-auto
-                                w-[65px]
-                                md:w-[75px]
-                                lg:w-[90px]
-                            "
+    h-auto
+    w-[110px]
+    md:w-[130px]
+    lg:w-[150px]
+  "
             />
           </Link>
 

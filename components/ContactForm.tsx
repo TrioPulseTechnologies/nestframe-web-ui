@@ -95,7 +95,7 @@ export default function ContactForm() {
                 </p>
 
                 <p className="mt-4 text-lg font-semibold text-[#231d18]">
-                  +1 (212) 555-0198
+                  +91 84698 76543
                 </p>
               </div>
 
@@ -105,9 +105,11 @@ export default function ContactForm() {
                 </p>
 
                 <p className="mt-4 text-lg font-semibold text-[#231d18]">
-                  214 Waverly Lane
+                  503 Elegance Avenue
                   <br />
-                  Greenwich Village, New York
+                  Marine road,
+                  <br />
+                  Mumbai 400020
                 </p>
               </div>
 
@@ -117,7 +119,7 @@ export default function ContactForm() {
                 </p>
 
                 <p className="mt-4 text-lg font-semibold text-[#231d18]">
-                  Typically within 24–48 hours.
+                  Typically within 24-48 hours.
                 </p>
               </div>
 

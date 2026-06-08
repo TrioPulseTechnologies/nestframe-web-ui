@@ -78,7 +78,7 @@ export default function ProjectsSection() {
           >
             <div className="relative h-[420px] w-full overflow-hidden">
               <Image
-                src="/images/luxury-room.png"
+                src="/images/signatureResidence.png"
                 alt="Signature residential interior"
                 fill
                 className="object-cover transition duration-700 group-hover:scale-105"
@@ -127,7 +127,7 @@ export default function ProjectsSection() {
           >
             <div className="relative h-[420px] w-full overflow-hidden">
               <Image
-                src="/images/empty-room.png"
+                src="/images/boutiqueHospitality.png"
                 alt="Boutique hospitality interior"
                 fill
                 className="object-cover transition duration-700 group-hover:scale-105"

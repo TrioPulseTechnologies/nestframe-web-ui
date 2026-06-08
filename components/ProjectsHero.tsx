@@ -123,7 +123,7 @@ export default function ProjectsHero() {
               >
                 <div className="overflow-hidden rounded-[32px]">
                   <Image
-                    src="/images/luxury-room.png"
+                    src="/images/projects/projects_hero_1.png"
                     alt=""
                     width={700}
                     height={900}
@@ -144,7 +144,7 @@ export default function ProjectsHero() {
               >
                 <div className="mt-10 overflow-hidden rounded-[32px]">
                   <Image
-                    src="/images/empty-room.png"
+                    src="/images/projects/projects_hero_2_updated.png"
                     alt=""
                     width={700}
                     height={900}
